@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Swati Subhedar | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    body {
+      scroll-snap-type: y mandatory;
+      overflow-y: scroll;
+    }
+
+    section {
+      height: 100vh;
+      scroll-snap-align: start;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+    }
+
+    .slide {
+      max-width: 900px;
+      width: 100%;
+      color: #fff;
+    }
+
+    h1 {
+      font-size: 48px;
+      margin-bottom: 15px;
+    }
+
+    h2 {
+      font-size: 34px;
+      margin-bottom: 20px;
+      border-bottom: 3px solid rgba(255,255,255,0.6);
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    p, li {
+      font-size: 20px;
+      line-height: 1.7;
+    }
+
+    ul {
+      margin-left: 20px;
+      margin-top: 10px;
+    }
+
+    /* Slide Backgrounds */
+    .hero { background: linear-gradient(135deg, #1d2671, #c33764); }
+    .about { background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); }
+    .education { background: linear-gradient(135deg, #42275a, #734b6d); }
+    .skills { background: linear-gradient(135deg, #134e5e, #71b280); }
+    .project { background: linear-gradient(135deg, #283048, #859398); }
+    .experience { background: linear-gradient(135deg, #232526, #414345); }
+    .contact { background: linear-gradient(135deg, #141e30, #243b55); }
+
+    .skill-box span {
+      display: inline-block;
+      background: rgba(255,255,255,0.15);
+      padding: 10px 16px;
+      margin: 8px;
+      border-radius: 20px;
+      font-size: 16px;
+    }
+
+    @media (max-width: 768px) {
+      h1 { font-size: 34px; }
+      h2 { font-size: 26px; }
+      p, li { font-size: 18px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Slide 1 -->
+<section class="hero">
+  <div class="slide">
+    <h1>Swati Subhedar</h1>
+    <p>Aspiring Software Engineer</p>
+  </div>
+</section>
+
+<!-- Slide 2 -->
+<section class="about">
+  <div class="slide">
+    <h2>About Me</h2>
+    <p>
+      Graduate student trained at JSpiders Rajajinagar with strong knowledge in
+      software development. Hands-on experience in Java Full Stack, proficient
+      in Java, SQL, and web technologies, and eager to work on real-world projects.
+    </p>
+  </div>
+</section>
+
+<!-- Slide 3 -->
+<section class="education">
+  <div class="slide">
+    <h2>Education</h2>
+    <ul>
+      <li><strong>PUC (2019)</strong> – Government PU College, Majalatti</li>
+      <li><strong>Bachelor of Engineering (2021)</strong> – Hirasugar Institute of Technology, Nidasoshi (VTU)</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Slide 4 -->
+<section class="skills">
+  <div class="slide">
+    <h2>Skills</h2>
+    <div class="skill-box">
+      <span>Java</span><span>HTML</span><span>CSS</span><span>JavaScript</span>
+      <span>SQL</span><span>Git & GitHub</span><span>Maven</span>
+      <span>Linux</span><span>CI/CD</span><span>Spring Boot</span>
+    </div>
+  </div>
+</section>
+
+<!-- Slide 5 -->
+<section class="project">
+  <div class="slide">
+    <h2>Project</h2>
+    <p>
+      <strong>Fraud Detection System</strong><br />
+      Web-based system using Flask and Machine Learning to identify suspicious
+      transactions with authentication, preprocessing, classification, alerts,
+      and reporting.
+    </p>
+  </div>
+</section>
+
+<!-- Slide 6 -->
+<section class="experience">
+  <div class="slide">
+    <h2>Experience</h2>
+    <p>
+      <strong>Java Full Stack Intern</strong><br />
+      JSpiders Training Institute, Rajajinagar<br />
+      Jun 2025 – Dec 2025
+    </p>
+  </div>
+</section>
+
+<!-- Slide 7 -->
+<section class="contact">
+  <div class="slide">
+    <h2>Contact</h2>
+    <p>Email: subhedarswati7@gmail.com</p>
+    <p>Phone: 8971806192</p>
+  </div>
+</section>
+
+</body>
+</html>
